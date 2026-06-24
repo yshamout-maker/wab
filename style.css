@@ -1,0 +1,146 @@
+body {
+background-color: #f4f7fb;
+color: #102040;
+font-family: Arial, sans-serif;
+text-align: center;
+margin: 0; }
+/* Header style */
+.header {
+background-color: #3157c9;
+color: white;
+padding: 25px; }
+.header h1 {
+font-size: 36px; }
+.header a {
+color: white;
+margin: 10px;
+text-decoration: none; }
+/* General section style */
+.section {
+background-color: white;
+padding: 30px;
+margin: 15px;
+border: 1px solid #d9e2f3;
+border-radius: 12px; }
+/* Hero section */
+.hero img {
+width: 150px;
+border-radius: 50%; }
+.hero h2 {
+font-size: 30px;
+color: #102040; }
+.hero h3 {
+color: #3157c9; }
+/* Element Selector - لتنسيق العناوين والاقتباسات */
+h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #102040;
+}
+
+blockquote {
+    background-color: #eef9f0; /* خلفية خضراء خفيفة */
+    color: #2b7a4b;            /* لون النص */
+    padding: 15px;             /* مسافة داخلية */
+    margin: 15px 0;            /* مسافة خارجية */
+    border-left: 5px solid #2b7a4b; /* الخط الأخضر الجانبي */
+    border-radius: 4px;
+}
+/* Element Selector - لتنسيق عناصر قائمة المهارات */
+ul {
+    list-style: none; /* إخفاء النقاط السوداء الافتراضية */
+    padding: 0;
+    max-width: 450px;
+    margin: 0 auto;   /* لتوسيط القائمة في منتصف المربع */
+}
+
+ul li {
+    background-color: #fff8f0; /* خلفية برتقالية خفيفة جداً */
+    border: 1px solid #ffe3c2; /* إطار برتقالي ناعم */
+    border-radius: 6px;        /* حواف دائرية */
+    padding: 12px;             /* مسافة داخلية للحقل */
+    margin-bottom: 10px;       /* مسافة تفصل كل مهارة عن الأخرى */
+    color: #d47a00;            /* لون النص البرتقالي */
+    font-weight: bold;
+    text-align: left;          /* لجعل النص يبدأ من اليسار */
+}
+/* Class Selector - لتنسيق صناديق المشاريع وروابطها */
+.project {
+    background-color: #f8f6ff; /* خلفية بنفسجية خفيفة جداً */
+    border: 1px solid #d9d2f9; /* إطار بنفسجي ناعم */
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+    text-align: left;          /* محاذاة النص لليسار */
+}
+
+.project h3 {
+    margin: 0 0 5px 0;
+    color: #102040;
+}
+
+.project-link {
+    color: #3157c9;
+    text-decoration: none; /* إزالة الخط السفلي من الرابط */
+    font-weight: bold;
+    font-size: 14px;
+}
+/* Element Selector - لتنسيق حقول الإدخال والفورم */
+form {
+    text-align: left;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+form label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    color: #102040;
+    font-size: 14px;
+}
+
+/* ID Selector - استهداف كل حقل إدخال ومربع نص عبر الـ ID الخاص به */
+#name, #email, #subject, #message {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #d9e2f3;
+    border-radius: 6px;
+    box-sizing: border-box; /* تضمن ألا يخرج الحقل عن حدود الصندوق */
+    background-color: #fff;
+}
+
+/* استهداف زر الإرسال وتلوينه باللون الوردي المحمر حسب التصميم */
+form input[type="submit"] {
+    background-color: #e91e63; /* اللون الوردي المحمر */
+    color: white;
+    font-size: 16px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-weight: bold;
+}
+/* ستايل مخصص لألوان خلفيات الأقسام لتطابق التصميم */
+
+/* 1. قسم About Me - خلفية خضراء خفيفة جداً */
+.section:nth-of-type(1) {
+    background-color: #f2faf4; /* أخضر ناعم ومتناسق مع الاقتباس */
+}
+
+/* 2. قسم My Skills - خلفية صفراء/برتقالية خفيفة جداً */
+.section:nth-of-type(2) {
+    background-color: #fff9f2; /* برتقالي مصفر ناعم */
+}
+
+/* 3. قسم My Projects - خلفية بنفسجية خفيفة جداً */
+.section:nth-of-type(3) {
+    background-color: #f8f6ff; /* بنفسجي هادئ جداً */
+}
+
+/* 4. قسم Contact Me - خلفية وردية خفيفة جداً */
+.section:nth-of-type(4) {
+    background-color: #fff5f7; /* وردي ناعم متناسق مع زر الإرسال */
+}
